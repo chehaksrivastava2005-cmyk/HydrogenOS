@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>HydrogenOS</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body><div class="sidebar"><h2>HydrogenOS</h2><div class="nav-item"><a href="pages/dashboard.html">Dashboard</a></div><div class="nav-item"><a href="pages/digital_twin.html">Digital Twin</a></div><div class="nav-item"><a href="pages/optimization.html">Optimization</a></div><div class="nav-item"><a href="pages/experiments.html">Experiments</a></div><div class="nav-item"><a href="pages/knowledge_graph.html">Knowledge Graph</a></div><div class="nav-item"><a href="pages/planner.html">Planner</a></div></div><div class="main-content">
+
+<div class="app">
+
+<div class="topbar">
+
+<div>
+
+<h1>HydrogenOS</h1>
+
+<p>
+Autonomous Electrolyzer Intelligence Platform
+</p>
+
+</div>
+
+<div class="status">
+SYSTEM ONLINE
+</div>
+
+</div>
+
+
+<div class="status-grid"><div class="status-card"><a href="pages/digital_twin.html">Digital Twin</a> ? Active</div><div class="status-card">Optimizer ? Active</div><div class="status-card">Experiment Agent ? Active</div><div class="status-card"><a href="pages/knowledge_graph.html">Knowledge Graph</a> ? Active</div></div><div class="metrics">
+
+<div class="metric-card">
+<span>Hydrogen Rate</span>
+<h2 id="hydrogen">--</h2>
+<small>cm³/min</small>
+</div>
+
+<div class="metric-card">
+<span>Health</span>
+<h2 id="health">--</h2>
+<small>%</small>
+</div>
+
+<div class="metric-card">
+<span>Power</span>
+<h2 id="power">--</h2>
+<small>W</small>
+</div>
+
+<div class="metric-card">
+<span>Optimal Current</span>
+<h2 id="bestCurrent">--</h2>
+<small>A</small>
+</div>
+
+</div>
+
+
+<div class="grid">
+
+<div class="panel">
+
+<h3><a href="pages/digital_twin.html">Digital Twin</a> Controls</h3>
+
+<input id="currentInput"
+type="number"
+value="2.21"
+step="0.01">
+
+<input id="voltageInput"
+type="number"
+value="2.45"
+step="0.01">
+
+<button onclick="runAnalysis()">
+Analyze System
+</button>
+
+</div>
+
+
+<div class="panel">
+
+<h3>Experiment Agent</h3>
+
+<div id="recommended">
+--
+</div>
+
+</div>
+
+</div>
+
+
+<div class="chart-panel">
+
+<h3>Current vs Hydrogen</h3>
+
+<canvas id="hydrogenChart"></canvas>
+
+</div>
+
+<div class="chart-panel">
+
+<h3>Current vs Health</h3>
+
+<canvas id="healthChart"></canvas>
+
+</div>
+
+
+<div class="topology"><div class="node">Power Supply<br>5.41W</div><div class="arrow">?</div><div class="node">Electrolyzer<br>2.21A | 2.45V</div><div class="arrow">?</div><div class="node">Hydrogen Output<br>12.2 cm3/min</div></div><div class="chart-row"><div class="chart-card"><h3>Pareto Front</h3><canvas id="paretoChart"></canvas></div><div class="chart-card"><h3>Health vs Current</h3><canvas id="healthCurrentChart"></canvas></div></div><div class="planner">
+
+<h3>Ask HydrogenOS</h3>
+
+<input
+id="plannerInput"
+placeholder="Ask about <a href="pages/optimization.html">Optimization</a>, health, efficiency..."
+>
+
+<button onclick="askPlanner()">
+Submit
+</button>
+
+<div id="plannerOutput">
+Ready.
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</div></body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

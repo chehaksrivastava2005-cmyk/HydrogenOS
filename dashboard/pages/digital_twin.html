@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Digital Twin</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<h1>Digital Twin Laboratory</h1>
+
+<label>Current (A)</label>
+<input id="currentInput" type="number" min="0.8" max="4.2" step="0.01" value="2.21">
+
+<br><br>
+
+<label>Voltage (V)</label>
+<input id="voltageInput" type="number" min="1.4" max="3.0" step="0.01" value="2.45">
+
+<br><br>
+
+<button onclick="runSimulation()">
+Simulate
+</button>
+
+<div id="liveTwin"></div>
+
+<script src="twin.js"></script>
+
+</body>
+</html>
+
+

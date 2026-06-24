@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.vscode/
+
+knowledge_base/papers/
+knowledge_base/processed/
+
+*.csv
+
+optuna_study.db
+
+.DS_Store
